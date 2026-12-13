@@ -6,13 +6,12 @@
 
 ## About Me 
 
-I'm an Astrophysics graduate with a post-graduate Master in Space Science. 
+I am an Astrophysics graduate with a post-graduate Master in Space Science. 
 
-Interested in space science, machine learning, and cosmology.<br>
+I am interested in space science, machine learning, and cosmology.<br>
 
 my profile and newsletters on [Substack](https://substack.com/@backyardmagazine).<br>
-I wrote a small book of fiction.<br>
-my [personal website](https://anvi-git.github.io/backyard_thoughts/).
+my [website](https://anvi-git.github.io/backyard_thoughts/).
 
 ---
 ### Languages
