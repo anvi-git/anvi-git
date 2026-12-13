@@ -6,16 +6,13 @@
 
 ## About Me 
 
-I'm an Astrophysics graduate and I'm currently enrolled in a post-graduate Master in Space Science. 
+I'm an Astrophysics graduate with a post-graduate Master in Space Science. 
 
-cosmology, machine learning, computing integrals very fast! In Python and - soon - in Julia.<br>
+Interested in space science, machine learning, and cosmology.<br>
 
-a newsletter on [history and philosophy of science](https://heraldingtime.substack.com/).<br>
-a newsletter on [cosmology](https://lastscatteringsurface.substack.com).<br>
-a newsletter on [music](https://spaceofsound.substack.com/).<br>
+my profile and newsletters on [Substack]([https://heraldingtime.substack.com/](https://substack.com/@backyardmagazine)).<br>
 I wrote a small book of fiction.<br>
-check my [book](https://github.com/anvi-git/Project_Book_library) library.<br>
-my [personal website](https://anvi-git.github.io/backyard_thougths).
+my [personal website]([https://anvi-git.github.io/backyard_thougths](https://anvi-git.github.io/backyard_thoughts/)).
 
 ---
 ### Languages
@@ -27,8 +24,6 @@ Norwegian <img src="https://github.com/anvi-git/anvi-git/blob/main/stickers/norw
 ## Get in touch with me
 - [**Mail**](aviscusi11@gmail.com)
 - [**Newsletter**](https://substack.com/@anvianvi)
-- [**All my links**](https://anvi-git.github.io/backyard_thougths)
-
 <p align="center">
   <img src="https://github.com/anvi-git/anvi-git/blob/main/22agosto-1.jpg" alt="Banner" width="800" height="150">
   <sub><br><small><small>this startrail was created by me in August 2016.
