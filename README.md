@@ -10,9 +10,9 @@ I'm an Astrophysics graduate with a post-graduate Master in Space Science.
 
 Interested in space science, machine learning, and cosmology.<br>
 
-my profile and newsletters on [Substack]([https://heraldingtime.substack.com/](https://substack.com/@backyardmagazine)).<br>
+my profile and newsletters on [Substack]([https://heraldingtime.substack.com/](https://substack.com/@backyardmagazine).<br>
 I wrote a small book of fiction.<br>
-my [personal website]([https://anvi-git.github.io/backyard_thougths](https://anvi-git.github.io/backyard_thoughts/)).
+my [personal website]([https://anvi-git.github.io/backyard_thougths](https://anvi-git.github.io/backyard_thoughts/).
 
 ---
 ### Languages
